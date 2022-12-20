@@ -1,0 +1,6 @@
+* [Home](https://github.com/bigfoott/ScrapedDuck/wiki)
+  * [Endpoints](https://github.com/bigfoott/ScrapedDuck/wiki/Endpoints)
+    * [Events](#)
+    * [Raids](#)
+    * [Research](#)
+    * [Eggs](#)
