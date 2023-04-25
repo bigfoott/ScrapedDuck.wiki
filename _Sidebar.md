@@ -4,3 +4,4 @@
     * [Raids](https://github.com/bigfoott/ScrapedDuck/wiki/Raids)
     * [Research](https://github.com/bigfoott/ScrapedDuck/wiki/Research)
     * [Eggs](https://github.com/bigfoott/ScrapedDuck/wiki/Eggs)
+  * [Rate Limits](https://github.com/bigfoott/ScrapedDuck/wiki/Rate-Limits)
