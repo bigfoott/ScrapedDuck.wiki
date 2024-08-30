@@ -65,7 +65,18 @@ Depending on the use case, many parsers (ex: Javascript's `Date.parse()`) will h
 
 ## Extra Data
 
-For some event types, it would be useful to have more information that what's provided in the title and heading of an event.
+All events include extra **generic** data (added in [#18](https://github.com/bigfoott/ScrapedDuck/pull/18)):
+
+```json
+"extraData": { 
+    "generic": {  
+        "hasSpawns": true,  
+        "hasFieldResearchTasks": true  
+    }  
+}  
+```
+
+For some event types, it would be useful to have more information than what's provided in the title and heading of an event.
 
 As of now, the following event types have extra data:
 
